@@ -20,7 +20,7 @@
     "preview": "npm run build && node tests/browser/server.mjs"
   },
   "dependencies": {
-    "rumdl-wasm": "0.4.0"
+    "rumdl-wasm": "0.4.1"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.13.0",
