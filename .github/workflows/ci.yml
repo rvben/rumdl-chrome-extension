@@ -28,7 +28,7 @@ jobs:
         run: make test-unit
 
       - name: Install Playwright Chromium
-        run: npx playwright install chromium --with-deps
+        run: make browsers PLAYWRIGHT_ARGS=--with-deps
 
       - name: Standalone UI and accessibility tests
         run: make test-browser

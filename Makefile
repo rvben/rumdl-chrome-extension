@@ -1,4 +1,4 @@
-.PHONY: all build clean typecheck lint test test-unit test-e2e test-browser preview test-smoke test-coverage install package watch check ci check-size
+.PHONY: all build clean typecheck lint test test-unit test-e2e test-browser preview test-smoke test-coverage install browsers package watch check ci check-size
 
 # Default target
 all: build
@@ -6,6 +6,10 @@ all: build
 # Install dependencies
 install:
 	npm install
+
+# Install Playwright's Chromium (pass PLAYWRIGHT_ARGS=--with-deps on CI runners)
+browsers:
+	npx playwright install chromium $(PLAYWRIGHT_ARGS)
 
 # Build the extension
 build:

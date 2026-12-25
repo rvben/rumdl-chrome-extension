@@ -22,7 +22,7 @@ jobs:
         run: make install
 
       - name: Install Playwright
-        run: npx playwright install chromium --with-deps
+        run: make browsers PLAYWRIGHT_ARGS=--with-deps
 
       - name: Build extension
         run: make build
